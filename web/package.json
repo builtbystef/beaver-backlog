@@ -9,7 +9,7 @@
     "ci": "vp check && vp build"
   },
   "dependencies": {
-    "@base-ui/react": "1.9.0",
+    "@base-ui/react": "1.10.0",
     "@dnd-kit/react": "0.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1",
